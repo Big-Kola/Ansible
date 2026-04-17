@@ -1,0 +1,4 @@
+version: 1.0.0 
+location: /home/big-kola/ansible/nodejs-app 
+linux_name: kola
+user_home_dir: /home/{{linux_name}}
